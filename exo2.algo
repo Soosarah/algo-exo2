@@ -1,0 +1,35 @@
+ALGORITHM exo2
+VAR
+    INTEGER l;
+    CHAR derc;
+    STRING s;
+     CHAR c;
+     INTEGER w;
+BEGIN
+ Write("write smthg");
+   Read(s);
+   l=0;
+   v=0;
+WHILE(s<>".")DO
+REPEAT
+   Read(derc);
+    l=l+1;
+    IF(derc='a' or derc='e' or derc='o' or  derc='i' or derc='u' or derc='y' )THEN
+     v=v+1;
+    END_IF
+ 
+UNTIL(derc=" " or derc='.' );
+    
+    w=w+1;
+
+END_WHILE
+write(w);
+write(v);
+
+
+
+
+
+
+
+END
